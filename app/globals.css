@@ -1,0 +1,3 @@
+:root { --bg:#0b1220; --card:#07101a; --text:#e6eef8; --accent: #164a72; }
+html,body,#__next { height:100% }
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:var(--text);display:flex;align-items:flex-start;justify-content:center}
