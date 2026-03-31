@@ -1,0 +1,6 @@
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+body{display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px;background:#0b1220;color:#e6eef8}
+#game{background:#07101a;padding:12px;border-radius:8px}
+canvas{background:#0c1824;display:block}
+#info{display:flex;gap:12px;align-items:center}
+button{padding:8px 12px;border-radius:6px;border:1px solid #2b4558;background:#164a72;color:#fff}
